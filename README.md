@@ -73,7 +73,7 @@ Add to your `build.zig.zon`:
 ```zig
 .dependencies = .{
     .xet = .{
-        .url = "https://github.com/yourusername/zig-xet/archive/main.tar.gz",
+        .url = "https://github.com/jedisct1/zig-xet/archive/main.tar.gz",
     },
 },
 ```
